@@ -1,0 +1,8 @@
+﻿  main.cpp
+d:\secretfile\code\dataoperation\dataoperation\deduplication.h(62): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  正在生成代码
+  185 of 695 functions (26.6%) were compiled, the rest were copied from previous compilation.
+    2 functions were new in current compilation
+    8 functions had inline decision re-evaluated but remain unchanged
+  已完成代码的生成
+  DataOperation.vcxproj -> D:\SecretFiLe\Code\DataOperation\x64\Release\DataOperation.exe
